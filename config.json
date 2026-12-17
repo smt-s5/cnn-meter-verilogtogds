@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "top",
+  "VERILOG_FILES": ["dir::src/top.v", "dir::src/weights_rom.v"],
+  "VERILOG_INCLUDE_DIRS": ["dir::src"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 40,
+  "FP_CORE_UTIL": 35
+}

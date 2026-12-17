@@ -1,0 +1,4 @@
+read_verilog -Isrc src/weights_rom.v src/top.v
+synth -top top -flatten
+stat
+write_verilog -noattr netlist.v

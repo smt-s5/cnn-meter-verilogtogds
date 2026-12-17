@@ -1,0 +1,10 @@
+runs/
+.venv/
+*.vcd
+*.out
+synth.log
+netlist.v
+output_files/
+db/
+incremental_db/
+.DS_Store
